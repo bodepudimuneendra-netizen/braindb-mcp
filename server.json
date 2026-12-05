@@ -1,0 +1,25 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.bodepudimuneendra-netizen/braindb-mcp",
+  "title": "BrainDB Cloud",
+  "description": "Hosted 5-layer Working Memory and Neo4j GraphRAG over 31 FastMCP tools.",
+  "version": "1.0.0",
+  "repository": {
+    "url": "https://github.com/bodepudimuneendra-netizen/braindb-mcp",
+    "source": "github"
+  },
+  "remotes": [
+    {
+      "type": "sse",
+      "url": "https://mcp.braindb.tech/mcp/sse",
+      "headers": [
+        {
+          "name": "Authorization",
+          "description": "Bearer tenant API key (Bearer bdb_live_...)",
+          "isRequired": true,
+          "isSecret": true
+        }
+      ]
+    }
+  ]
+}

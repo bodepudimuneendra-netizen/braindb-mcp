@@ -1,5 +1,6 @@
 {
   "name": "braindb-mcp",
+  "mcpName": "io.github.bodepudimuneendra-netizen/braindb-mcp",
   "version": "1.0.0",
   "description": "SOTA Cognitive Memory & GraphRAG FastMCP Guidance Bundle for Autonomous Agents & IDEs",
   "main": "index.js",

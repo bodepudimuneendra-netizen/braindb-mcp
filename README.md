@@ -1,3 +1,5 @@
+<!-- mcp-name: io.github.bodepudimuneendra-netizen/braindb-mcp -->
+
 # braindb-mcp — FastMCP CLI & Agent Memory Bundle for BrainDB Cloud
 
 [![FastMCP SSE](https://img.shields.io/badge/FastMCP-SSE%20Live-06B6D4)](https://braindb.tech/docs)
