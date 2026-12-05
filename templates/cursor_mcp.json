@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "braindb": {
+      "url": "https://mcp.braindb.tech/mcp/sse",
+      "headers": {
+        "Authorization": "Bearer bdb_live_YOUR_API_KEY"
+      }
+    }
+  }
+}
+

@@ -1,0 +1,41 @@
+[build-system]
+requires = ["setuptools>=61.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "braindb-mcp"
+version = "1.0.0"
+description = "SOTA Cognitive Memory & GraphRAG FastMCP Guidance Bundle for Autonomous Agents & IDEs"
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "Apache-2.0" }
+authors = [
+    { name = "BrainDB Cloud", email = "support@braindb.tech" }
+]
+keywords = [
+    "mcp",
+    "model-context-protocol",
+    "graphrag",
+    "neo4j",
+    "memory",
+    "anti-amnesia",
+    "cursor",
+    "claude",
+    "agents"
+]
+dependencies = []
+
+[project.urls]
+Homepage = "https://braindb.tech"
+Repository = "https://github.com/bodepudimuneendra-netizen/braindb-mcp"
+
+[project.scripts]
+braindb-mcp = "braindb_mcp.cli:main"
+braindb-init = "braindb_mcp.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["braindb_mcp*"]
+
+[tool.setuptools.package-data]
+braindb_mcp = ["assets/*.md", "assets/templates/*.json"]

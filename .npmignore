@@ -1,0 +1,8 @@
+braindb_mcp/
+pyproject.toml
+*.egg-info/
+__pycache__/
+*.pyc
+build/
+dist/
+

@@ -1,0 +1,48 @@
+{
+  "name": "braindb-mcp",
+  "version": "1.0.0",
+  "description": "SOTA Cognitive Memory & GraphRAG FastMCP Guidance Bundle for Autonomous Agents & IDEs",
+  "main": "index.js",
+  "exports": {
+    ".": "./index.js",
+    "./package.json": "./package.json"
+  },
+  "bin": {
+    "braindb-mcp": "./bin/cli.js",
+    "braindb-init": "./bin/cli.js"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "files": [
+    "index.js",
+    "AGENTS.md",
+    "rules.md",
+    "SKILL.md",
+    "instructions.md",
+    "mcp_tools_api.md",
+    "templates/",
+    "bin/"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/bodepudimuneendra-netizen/braindb-mcp.git"
+  },
+  "homepage": "https://braindb.tech",
+  "bugs": {
+    "url": "https://github.com/bodepudimuneendra-netizen/braindb-mcp/issues"
+  },
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "graphrag",
+    "neo4j",
+    "memory",
+    "anti-amnesia",
+    "cursor",
+    "claude-desktop",
+    "agentic-ai"
+  ],
+  "author": "BrainDB Cloud <support@braindb.tech>",
+  "license": "Apache-2.0"
+}

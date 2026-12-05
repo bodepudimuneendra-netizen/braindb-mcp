@@ -1,0 +1,14 @@
+{
+  "mcpServers": {
+    "braindb": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "mcp-remote",
+        "https://mcp.braindb.tech/mcp/sse",
+        "--header",
+        "Authorization: Bearer bdb_live_YOUR_API_KEY"
+      ]
+    }
+  }
+}
