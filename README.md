@@ -2,11 +2,13 @@
 
 # braindb-mcp — FastMCP CLI & Agent Memory Bundle for BrainDB Cloud
 
+[![npm](https://img.shields.io/npm/v/braindb-mcp?color=06B6D4)](https://www.npmjs.com/package/braindb-mcp)
+[![PyPI](https://img.shields.io/pypi/v/braindb-mcp?color=2563EB)](https://pypi.org/project/braindb-mcp/)
+[![MCP Registry](https://img.shields.io/badge/MCP%20Registry-Published-10B981)](https://registry.modelcontextprotocol.io)
 [![FastMCP SSE](https://img.shields.io/badge/FastMCP-SSE%20Live-06B6D4)](https://braindb.tech/docs)
-[![Neo4j GraphRAG](https://img.shields.io/badge/Backend-Neo4j%20GraphRAG-2563EB)](https://braindb.tech/benchmarks)
 [![License](https://img.shields.io/badge/License-Apache%202.0-10B981)](./LICENSE)
 
-**Live Control Plane:** [braindb.tech](https://braindb.tech/) · **Benchmarks:** [braindb.tech/benchmarks](https://braindb.tech/benchmarks) · **31-Tool Docs:** [braindb.tech/docs](https://braindb.tech/docs) · **For AI Agents:** [braindb.tech/for-ai](https://braindb.tech/for-ai) · **Compare:** [braindb.tech/vs](https://braindb.tech/vs)
+**Live Control Plane:** [braindb.tech](https://braindb.tech/) · **npm:** [npmjs.com/package/braindb-mcp](https://www.npmjs.com/package/braindb-mcp) · **PyPI:** [pypi.org/project/braindb-mcp](https://pypi.org/project/braindb-mcp/) · **Benchmarks:** [braindb.tech/benchmarks](https://braindb.tech/benchmarks) · **31-Tool Docs:** [braindb.tech/docs](https://braindb.tech/docs) · **For AI Agents:** [braindb.tech/for-ai](https://braindb.tech/for-ai) · **Compare:** [braindb.tech/vs](https://braindb.tech/vs)
 
 `braindb-mcp` connects Cursor, Claude Code, Claude Desktop, VS Code, Windsurf, and Google Antigravity to **[BrainDB Cloud](https://braindb.tech/)** over Server-Sent Events (`https://mcp.braindb.tech/mcp/sse`). Nothing heavy runs on your laptop — the CLI configures your IDE MCP endpoint and installs lean agent rule files (`AGENTS.md`, `.cursor/rules/braindb.mdc`, `CLAUDE.md`, `.github/copilot-instructions.md`) so your coding assistant checks live task state before touching source code.
 
