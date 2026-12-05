@@ -10,7 +10,7 @@ readme = "README.md"
 requires-python = ">=3.10"
 license = { text = "Apache-2.0" }
 authors = [
-    { name = "BrainDB Cloud", email = "support@braindb.tech" }
+    { name = "BrainDB Cloud", email = "hello@braindb.tech" }
 ]
 keywords = [
     "mcp",
