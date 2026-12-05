@@ -9,8 +9,8 @@
     "./package.json": "./package.json"
   },
   "bin": {
-    "braindb-mcp": "./bin/cli.js",
-    "braindb-init": "./bin/cli.js"
+    "braindb-mcp": "bin/cli.js",
+    "braindb-init": "bin/cli.js"
   },
   "engines": {
     "node": ">=18.0.0"
@@ -27,7 +27,7 @@
   ],
   "repository": {
     "type": "git",
-    "url": "https://github.com/bodepudimuneendra-netizen/braindb-mcp.git"
+    "url": "git+https://github.com/bodepudimuneendra-netizen/braindb-mcp.git"
   },
   "homepage": "https://braindb.tech",
   "bugs": {
