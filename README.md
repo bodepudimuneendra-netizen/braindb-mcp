@@ -16,7 +16,7 @@
 
 ## Why BrainDB Cloud Exists (vs. `dimknaf/braindb` & `brainmcp.dev`)
 
-Several separate open-source projects show up when searching "braindb" or "brain-mcp", and they solve completely different problems:
+Several separate open-source projects show up when searching "braindb", "brain db", or "brain-mcp", and they solve completely different problems:
 
 - **`brainmcp.dev` (`mordechaipotash/brain-mcp`)** archives local Claude Code / Codex JSONL transcripts into local DuckDB on a single workstation with 7 search/backup tools.
 - **`dimknaf/braindb`** is a self-hosted Rust and PostgreSQL personal knowledge base (`supports`, `contradicts`, temporal decay).
