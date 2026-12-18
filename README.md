@@ -8,7 +8,7 @@
 [![FastMCP SSE](https://img.shields.io/badge/FastMCP-SSE%20Live-06B6D4)](https://braindb.tech/docs)
 [![License](https://img.shields.io/badge/License-Apache%202.0-10B981)](./LICENSE)
 
-**Live Control Plane:** [braindb.tech](https://braindb.tech/) · **npm:** [npmjs.com/package/braindb-mcp](https://www.npmjs.com/package/braindb-mcp) · **PyPI:** [pypi.org/project/braindb-mcp](https://pypi.org/project/braindb-mcp/) · **Benchmarks:** [braindb.tech/benchmarks](https://braindb.tech/benchmarks) · **31-Tool Docs:** [braindb.tech/docs](https://braindb.tech/docs) · **For AI Agents:** [braindb.tech/for-ai](https://braindb.tech/for-ai) · **Compare:** [braindb.tech/vs](https://braindb.tech/vs)
+**Live Control Plane:** [braindb.tech](https://braindb.tech/) · **MultiVoice (Waitlist):** [braindb.tech/multivoice](https://braindb.tech/multivoice) · **npm:** [npmjs.com/package/braindb-mcp](https://www.npmjs.com/package/braindb-mcp) · **PyPI:** [pypi.org/project/braindb-mcp](https://pypi.org/project/braindb-mcp/) · **Benchmarks:** [braindb.tech/benchmarks](https://braindb.tech/benchmarks) · **31-Tool Docs:** [braindb.tech/docs](https://braindb.tech/docs) · **For AI Agents:** [braindb.tech/for-ai](https://braindb.tech/for-ai) · **Compare:** [braindb.tech/vs](https://braindb.tech/vs)
 
 `braindb-mcp` connects Cursor, Claude Code, Claude Desktop, VS Code, Windsurf, and Google Antigravity to **[BrainDB Cloud](https://braindb.tech/)** over Server-Sent Events (`https://mcp.braindb.tech/mcp/sse`). Nothing heavy runs on your laptop — the CLI configures your IDE MCP endpoint and installs lean agent rule files (`AGENTS.md`, `.cursor/rules/braindb.mdc`, `CLAUDE.md`, `.github/copilot-instructions.md`) so your coding assistant checks live task state before touching source code.
 
@@ -64,6 +64,19 @@ Pure cosine similarity breaks when answers span multiple files or later user cor
 | **PrecisionMemBench v4** | `GPT-4o-mini` | **93% (83/89)** | Prior pipeline `87.6%` | `+5.40 pts` |
 
 On PrecisionMemBench v4 over FastMCP SSE gateway, 83/89 adversarial cases passed; the 6 remaining misses occurred on ambiguous cross-turn pronouns sharing a `project_id` without explicit entity grounding. Separating deterministic state (`ACTIVE_TASK`) from semantic retrieval (`KNOWLEDGE`) prevents fuzzy vector search from guessing task completion.
+
+---
+
+## BrainDB MultiVoice (Early Access Waitlist)
+
+[BrainDB MultiVoice](https://braindb.tech/multivoice) extends BrainDB Cloud with single-microphone, far-field multi-speaker transcription (`Cohere-Transcribe-2.0` 4-bit + streaming acoustic identity mux, running inside `~1.7 GB` ASR inference VRAM on a single `8 GB` GPU) feeding structured turns directly into Neo4j GraphRAG:
+
+- **Friend-Proof Voice Prompting & Multi-Dictation:** Prompt LLMs or coding agents even when people talk nearby or interrupt, and cleanly attribute simultaneous multi-person dictation.
+- **Physical Room Reconstruction:** Virtual calls already separate audio tracks—physical rooms, depositions, and table discussions have one microphone. MultiVoice reconstructs chronological speaker order and overlaps for up to 8 speakers.
+- **Group Discussions With AI Agents:** Let autonomous agents follow multi-party meetings and commit speaker decisions straight into GraphRAG.
+- **NOTSOFAR-1 Small-SDM (Full 160-Clip / 80-Meeting / 235,560-Word Eval):** **`24.19% tcpWER`** / **`22.92% cpWER`** (`31.51% SISO WER`) with only **`2` false-alarm speakers** across `758` scored speakers (`5`-meeting subset: `18.12% tcpWER` offline / `18.55% tcpWER` live streaming), plus SWGDE-aligned SHA-256 WAV and RTTM/SRT/JSON forensic exports.
+
+Hosted MultiVoice GPU access and self-hosted `8 GB` GPU Docker pilots are onboarding via waitlist — [create a free BrainDB Cloud account to reserve your waitlist spot](https://braindb.tech/?waitlist=multivoice#auth-form-heading).
 
 ---
 
